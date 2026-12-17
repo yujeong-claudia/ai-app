@@ -1,0 +1,6 @@
+{
+  "name": "구름월드",
+  "description": "지원 회사와 직무, 나의 브랜드 키워드에 맞춰 자기소개서를 진단하고 다듬어주는 자기소개서 코칭 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
